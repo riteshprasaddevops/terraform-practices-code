@@ -9,7 +9,7 @@ resource "aws_instance" "server" {
   user_data = <<-EOF
     #!/bin/bash
 
-    # Variables
+    # Variabless
     package="nginx wget unzip"
     url="https://www.tooplate.com/zip-templates/2156_graphite_creative.zip"
     art_name="2156_graphite_creative"
