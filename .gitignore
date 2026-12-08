@@ -1,0 +1,12 @@
+1-terraform/.terraform.lock.hcl
+1-terraform/terraform.tfstate
+1-terraform/terraform.tfstate.backup
+1-terraform/.terraform
+bucket-terraform/.terraform.lock.hcl
+bucket-terraform/terraform.tfstate
+bucket-terraform/terraform.tfstate.backup
+bucket-terraform/.terraform
+import-terraform/.terraform.lock.hcl
+import-terraform/terraform.tfstate
+import-terraform/terraform.tfstate.backup
+import-terraform/.terraform
